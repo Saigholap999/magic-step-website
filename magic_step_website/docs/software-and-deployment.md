@@ -16,7 +16,7 @@ The repository already has GitHub Pages configured to publish the repository roo
 
 The updated site was verified live after this revision reached `main`. Future changes on a feature branch do not appear at the public URL until they reach the configured source and Pages completes a new build. Check the repository's Pages settings and deployment status for the current state.
 
-Published site: <https://saishgodage45-jpg.github.io/magic-step-website/>
+Current portfolio: <https://saigholap999.github.io/magic-step-website/> · [Magic Step field guide](https://saigholap999.github.io/magic-step-website/field-guide.html)
 
 ## Repository source
 

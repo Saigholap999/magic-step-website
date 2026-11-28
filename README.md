@@ -54,7 +54,7 @@ The listed capacitor and boost converter are shown in the detailed block diagram
 
 ## Design and manufacturing records
 
-SolidWorks was used for 3D modelling, component design, and assembly development. The combined [3D CAD and SolidWorks gallery](https://saishgodage45-jpg.github.io/magic-step-website/#cad-design) includes individual component models, mechanical drawings, and project development photographs. A historical full-assembly screenshot is retained in the asset archive but not shown in the website gallery because its depicted configuration conflicts with the current component record.
+SolidWorks was used for 3D modelling, component design, and assembly development. The combined [3D CAD and SolidWorks gallery](https://saigholap999.github.io/magic-step-website/notebook.html#cad-design) includes individual component models, mechanical drawings, and project development photographs. A historical full-assembly screenshot is retained in the asset archive but not shown in the website gallery because its depicted configuration conflicts with the current component record.
 
 The project fabrication record covers CAD work, preparation of the wooden sensor platform, piezoelectric sensor preparation, separate electronics assembly, and prototype integration. The following photographs document additional Tinkerers Lab learning activities; they are not claimed as Magic Step prototype components.
 
