@@ -1,23 +1,16 @@
-# Website Setup and Deployment
+# Website setup and deployment
+
+The field guide and engineering notebook are static pages. No build step, package installation or credentials are needed to run the site locally.
 
 ## Local preview
 
-The site is static HTML, CSS, and JavaScript. No dependency installation or build command is required. From the repository root, run:
-
-```powershell
-python -m http.server 8000
-```
-
-Then open <http://localhost:8000/> in a modern browser. Stop the local server with **Ctrl+C**. Three.js and Google Fonts are hosted remotely, so the interactive 3D explorer and web fonts require an internet connection.
+From the repository root, run `python -m http.server 8000` and visit <http://localhost:8000/>. The homepage uses only local styles, illustrations, scripts and images. The engineering notebook uses hosted Three.js and Google Fonts; its 3D explorer requires network access and WebGL.
 
 ## GitHub Pages
 
-The repository already has GitHub Pages configured to publish the repository root (`/`) from the `main` branch using the existing branch-based configuration. The project does not need a second Actions deployment workflow, so none was added.
+- Repository: <https://github.com/Saigholap999/magic-step-website>
+- Publish from branch `master`, folder `/ (root)`.
+- Field guide: <https://saigholap999.github.io/magic-step-website/>
+- Detailed notebook: <https://saigholap999.github.io/magic-step-website/notebook.html>
 
-The updated site was verified live after this revision reached `main`. Future changes on a feature branch do not appear at the public URL until they reach the configured source and Pages completes a new build. Check the repository's Pages settings and deployment status for the current state.
-
-Published site: <https://saishgodage45-jpg.github.io/magic-step-website/>
-
-## Repository source
-
-The root `index.html`, `assets/`, and `docs/` directories are the canonical Pages source. `magic_step_website/` is a retained mirror and is not the deployment source.
+Changes to the publishing branch appear after GitHub Pages completes deployment. The nested `magic_step_website/` directory is a retained historical mirror, not the fork’s homepage.

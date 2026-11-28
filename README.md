@@ -6,7 +6,9 @@ Magic Step is an engineering project exploring how piezoelectric sensors can con
 
 **Project status:** Prototype and design records are documented. Electrical output, charging behavior, and battery performance have not been independently validated; no measured performance is claimed.
 
-[Open the published website](https://saishgodage45-jpg.github.io/magic-step-website/)
+[Open the redesigned field guide](https://saigholap999.github.io/magic-step-website/) · [Engineering notebook](https://saigholap999.github.io/magic-step-website/notebook.html)
+
+This is a website redesign maintained by [Saigholap999](https://github.com/Saigholap999). The prototype, photographs, CAD records and technical documentation are credited to Group 16 and the [original Magic Step repository](https://github.com/saishgodage45-jpg/magic-step-website).
 
 ## Project overview
 
@@ -132,7 +134,8 @@ Open <http://localhost:8000/>. A modern browser and an internet connection are n
 
 ```text
 .
-├── index.html
+├── index.html                  # Field-guide homepage
+├── notebook.html               # Original detailed engineering notebook
 ├── assets/
 │   ├── css/                    # Responsive website styles
 │   ├── images/
@@ -149,8 +152,8 @@ Open <http://localhost:8000/>. A modern browser and an internet connection are n
 
 ## GitHub Pages
 
-GitHub Pages is already configured to publish the repository root (`/`) from the `main` branch. The current deployment mode is the existing branch-based configuration; no parallel Actions workflow was added. Changes on another branch do not appear on the public site until they are merged into the configured source branch and Pages completes a build. See [website setup and deployment](docs/software-and-deployment.md).
+This fork publishes the repository root (`/`) from `master`. Deployment is branch-based; no parallel Actions workflow was added. Changes on another branch do not appear on the public site until they are merged into the configured source branch and Pages completes a build. See [website setup and deployment](docs/software-and-deployment.md).
 
 ## References and acknowledgements
 
-The site includes references on piezoelectric energy harvesting and acknowledges the Department of Mechanical Engineering and Tinkerers Lab at Sanjivani University for facilities and guidance. See the [website references section](https://saishgodage45-jpg.github.io/magic-step-website/#references).
+The site includes references on piezoelectric energy harvesting and acknowledges the Department of Mechanical Engineering and Tinkerers Lab at Sanjivani University for facilities and guidance. See the [website references section](https://saigholap999.github.io/magic-step-website/notebook.html#references).
