@@ -2,7 +2,7 @@
 
 [Open my website](https://saigholap999.github.io/magic-step-website/) · [Rotary composter guide](https://saigholap999.github.io/rotary-composter-field-guide/) · [Magic Step field guide](https://saigholap999.github.io/magic-step-website/field-guide.html)
 
-The homepage is a personal index of my public engineering guides. The rotary composter preview comes from its linked field guide. The technical records below are credited to the original Magic Step project.
+The homepage is a personal index of my public engineering guides. The technical records below are credited to the original Magic Step project.
 
 ## Magic Step — Footstep Power Generation System
 

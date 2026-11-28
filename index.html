@@ -44,14 +44,8 @@
     .figure-top,.figure-bottom { justify-content:space-between; padding:.75rem 1rem; gap:1rem; }
     .figure-top { color:#e2e7f6; }
     .fig-num { color:var(--lime); }
-    .figure-photo { display:block; width:100%; height:auto; aspect-ratio:1.8; object-fit:cover; background:#d8d9db; }
-    .figure-photo[data-project='drum'] { object-position:50% 53%; }
-    .figure-photo[data-project='step'] { object-position:50% 54%; }
+    .figure-photo { display:block; width:100%; height:auto; aspect-ratio:1.8; object-fit:cover; object-position:50% 54%; background:#d8d9db; }
     figcaption a { color:white; font-size:.92rem; font-weight:650; }
-    .switch { display:flex; gap:.45rem; }
-    .switch button { border:1px solid #8a96b3; border-radius:50%; height:35px; width:35px; cursor:pointer; background:transparent; color:white; font:600 .8rem var(--mono); }
-    .switch button[aria-pressed='true'] { background:var(--lime); border-color:var(--lime); color:var(--ink); }
-    [hidden] { display:none !important; }
     section { scroll-margin-top:1rem; }
     .projects { border-block:1px solid var(--line); padding:clamp(2rem,4vw,4rem) 0; }
     .section-title { justify-content:space-between; gap:1.2rem; margin-bottom:1.4rem; }
@@ -101,11 +95,9 @@
         <a class="cta" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
       </div>
       <figure aria-label="Featured project preview">
-        <div class="figure-top micro"><span>From the project shelf</span><span class="fig-num" id="plate">01 / 02</span></div>
-        <img class="figure-photo" data-project="drum" src="assets/images/rotary-composter-preview.webp" alt="CAD view of the composting drum resting on its braced frame" width="1500" height="1167">
-        <figcaption class="figure-bottom"><span aria-live="polite"><a id="featured" href="https://saigholap999.github.io/rotary-composter-field-guide/">The turning drum ↗</a></span>
-          <div class="switch" role="group" aria-label="Select featured project" hidden><button type="button" data-project="drum" aria-pressed="true" aria-label="Show rotary composter">01</button><button type="button" data-project="step" aria-pressed="false" aria-label="Show Magic Step">02</button></div>
-        </figcaption>
+        <div class="figure-top micro"><span>From the project shelf</span><span class="fig-num">Magic Step</span></div>
+        <img class="figure-photo" src="assets/images/engineering-journey/piezo-sensor-soldering.jpg" alt="Leads being soldered to a piezoelectric disc on the Magic Step workbench" width="768" height="1024">
+        <figcaption class="figure-bottom"><a href="field-guide.html">Explore Magic Step ↗</a></figcaption>
       </figure>
     </section>
     <section class="projects" id="projects" aria-labelledby="work">
@@ -116,29 +108,5 @@
     <section class="about" id="about" aria-labelledby="about-title"><div class="bar micro" id="about-title">About this collection</div><div><p>I publish these guides under <strong>@Saigholap999</strong>. Each guide brings drawings, build photographs, and project notes into one place. You’ll find the original student teams credited on the individual project pages.</p><a class="source" href="https://github.com/Saigholap999">Visit my GitHub profile ↗</a></div></section>
   </main>
   <footer><div class="wrap foot"><span>Saigholap999 · Personal portfolio</span><a href="#top">Back to top ↑</a></div></footer>
-  <script>
-    const previews = {
-      drum: ['01 / 02', 'The turning drum ↗', 'https://saigholap999.github.io/rotary-composter-field-guide/', 'assets/images/rotary-composter-preview.webp', 'CAD view of the composting drum resting on its braced frame'],
-      step: ['02 / 02', 'Magic Step ↗', 'field-guide.html', 'assets/images/engineering-journey/piezo-sensor-soldering.jpg', 'Leads being soldered to a piezoelectric disc on the Magic Step workbench']
-    };
-    const switcher = document.querySelector('.switch');
-    const buttons = [...switcher.querySelectorAll('button')];
-    const photo = document.querySelector('.figure-photo');
-    const featured = document.querySelector('#featured');
-    switcher.hidden = false;
-    for (const button of buttons) {
-      button.addEventListener('click', () => {
-        const key = button.dataset.project;
-        const [number, title, href, src, alt] = previews[key];
-        document.querySelector('#plate').textContent = number;
-        featured.textContent = title;
-        featured.href = href;
-        photo.src = src;
-        photo.alt = alt;
-        photo.dataset.project = key;
-        for (const item of buttons) item.setAttribute('aria-pressed', String(item === button));
-      });
-    }
-  </script>
 </body>
 </html>
