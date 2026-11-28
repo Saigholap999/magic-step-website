@@ -1,4 +1,10 @@
-# MAGIC STEP — Footstep Power Generation System
+# Saigholap999 — Personal portfolio
+
+[Open my website](https://saigholap999.github.io/magic-step-website/) · [Rotary composter guide](https://saigholap999.github.io/rotary-composter-field-guide/) · [Magic Step field guide](https://saigholap999.github.io/magic-step-website/field-guide.html)
+
+The homepage is a personal index of my public engineering guides. The rotary composter preview comes from its linked field guide. The technical records below are credited to the original Magic Step project.
+
+## Magic Step — Footstep Power Generation System
 
 **Group 16 · Department of Mechanical Engineering · Sanjivani University, Kopargaon**
 
@@ -6,7 +12,7 @@ Magic Step is an engineering project exploring how piezoelectric sensors can con
 
 **Project status:** Prototype and design records are documented. Electrical output, charging behavior, and battery performance have not been independently validated; no measured performance is claimed.
 
-[Open the redesigned field guide](https://saigholap999.github.io/magic-step-website/) · [Engineering notebook](https://saigholap999.github.io/magic-step-website/notebook.html)
+[Open the redesigned field guide](https://saigholap999.github.io/magic-step-website/field-guide.html) · [Engineering notebook](https://saigholap999.github.io/magic-step-website/notebook.html)
 
 This is a website redesign maintained by [Saigholap999](https://github.com/Saigholap999). The prototype, photographs, CAD records and technical documentation are credited to Group 16 and the [original Magic Step repository](https://github.com/saishgodage45-jpg/magic-step-website).
 
@@ -134,7 +140,8 @@ Open <http://localhost:8000/>. A modern browser and an internet connection are n
 
 ```text
 .
-├── index.html                  # Field-guide homepage
+├── index.html                  # Personal portfolio homepage
+├── field-guide.html            # Magic Step field guide
 ├── notebook.html               # Original detailed engineering notebook
 ├── assets/
 │   ├── css/                    # Responsive website styles

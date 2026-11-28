@@ -127,7 +127,7 @@ dialog p { margin-top: .7rem; }
 @media (max-width: 680px) {
   .hero, .mechanism, .resources { grid-template-columns: 1fr; gap: 2rem; }
   .mast-inner { min-height: 58px; flex-wrap: wrap; gap: .25rem .8rem; padding-block: .65rem .45rem; }
-  nav { order: 3; width: 100%; gap: 1.25rem; }
+  nav { order: 3; width: 100%; flex-wrap: wrap; gap: .2rem 1rem; }
   nav a { padding-block: .3rem; }
   h1 { font-size: clamp(4rem, 14.8vw, 6rem); }
   .hero { padding-top: 2.4rem; }

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark"><meta name="theme-color" content="#f7f5eb">
+  <meta name="description" content="A field guide to Magic Step, Group 16’s six-disc footstep energy prototype at Sanjivani University. Explore the mechanism, build photographs and engineering notebook.">
+  <title>Magic Step — Prototype Field Guide</title>
+  <script>try { const mode = localStorage.getItem('ms-field-mode'); if (mode === 'night' || mode === 'day') document.documentElement.dataset.mode = mode; } catch {}</script>
+  <link rel="stylesheet" href="assets/css/field-guide.css"><script defer src="assets/js/field-guide.js"></script>
+</head>
+<body id="top"><a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="shell mast-inner"><a class="brand" href="#top"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M6 21l7-12h6l-7 12zm10 2l7-12h4l-7 12z" fill="var(--paper)"/></svg><strong>Magic Step</strong></a><nav aria-label="Main navigation"><a href="./">← Portfolio</a><a href="#mechanism">Mechanism</a><a href="#journal">Build journal</a><a href="notebook.html">Notebook <span aria-hidden="true">↗</span></a></nav><button class="mode" hidden type="button" id="mode" aria-label="Night theme" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg></button></div></header>
+<main class="shell" id="main">
+  <section class="hero" aria-labelledby="hero-title"><div class="intro"><p class="eyebrow kicker"><i></i> Engineering field guide <span>/</span> Nº 16</p><h1 id="hero-title">Energy in<br><em>a footstep.</em></h1><p class="lede">Can a wooden tile turn the pressure of a step into an electrical pulse? Magic Step explores that question with six piezoelectric discs and a separate electronics bench.</p><div class="actions"><a class="primary" href="#mechanism">Explore the mechanism <span aria-hidden="true">↓</span></a><a class="text-link" href="notebook.html#cad-design">Open CAD explorer <span aria-hidden="true">↗</span></a></div></div><figure class="hero-figure"><div class="drawing" aria-label="Sensor platform illustrations">
+  <div class="drawing-head"><span class="eyebrow">MS–01 / Sensor platform</span><span class="cross" aria-hidden="true">✛</span></div>
+  <svg viewBox="0 0 460 245" role="img" aria-label="Schematic of the wooden platform and its six piezoelectric discs">
+    <defs><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" stroke="#805d43" opacity=".22"/></pattern></defs>
+    <g id="assembly-view">
+      <path d="M29 138L267 235L421 142L181 49Z" fill="#123d34" opacity=".52"/>
+      <path d="M35 110L272 205L272 218L35 123Z" fill="#ad7853" stroke="#102f29"/>
+      <path d="M272 205L419 121L419 134L272 218Z" fill="#bd8c65" stroke="#102f29"/>
+      <g transform="matrix(.85 .34 -.98 .56 182 26)"><rect width="280" height="150" fill="#efd4a8" stroke="#392f25" stroke-width="2"/><rect x="7" y="7" width="266" height="136" fill="url(#hatch)" stroke="#b38c67" stroke-width="1" stroke-dasharray="4 4"/><circle cx="44" cy="38" r="15" fill="#efb164" stroke="#895d38" stroke-width="1.4"/><circle cx="44" cy="38" r="11" fill="#fff2cf" stroke="#b8884c" stroke-width="1"/>
+<circle cx="139" cy="38" r="15" fill="#efb164" stroke="#895d38" stroke-width="1.4"/><circle cx="139" cy="38" r="11" fill="#fff2cf" stroke="#b8884c" stroke-width="1"/>
+<circle cx="234" cy="38" r="15" fill="#efb164" stroke="#895d38" stroke-width="1.4"/><circle cx="234" cy="38" r="11" fill="#fff2cf" stroke="#b8884c" stroke-width="1"/>
+<circle cx="44" cy="111" r="15" fill="#efb164" stroke="#895d38" stroke-width="1.4"/><circle cx="44" cy="111" r="11" fill="#fff2cf" stroke="#b8884c" stroke-width="1"/>
+<circle cx="139" cy="111" r="15" fill="#efb164" stroke="#895d38" stroke-width="1.4"/><circle cx="139" cy="111" r="11" fill="#fff2cf" stroke="#b8884c" stroke-width="1"/>
+<circle cx="234" cy="111" r="15" fill="#efb164" stroke="#895d38" stroke-width="1.4"/><circle cx="234" cy="111" r="11" fill="#fff2cf" stroke="#b8884c" stroke-width="1"/></g>
+      <path d="M343 125l34 -45h45M108 144l-25 34H43" fill="none" stroke="#fff4dc" stroke-width="1.3"/>
+      <g fill="#f4f1df" font-family="monospace" font-size="11"><text x="390" y="72">01</text><text x="43" y="171">02</text></g>
+    </g>
+    <g id="sensor-view" style="display:none"><rect x="75" y="48" width="298" height="135" fill="#efd4a8" stroke="#573d2c" stroke-width="2"/><rect x="81" y="54" width="286" height="123" fill="url(#hatch)" stroke="#b38c67" stroke-dasharray="4 3"/><circle cx="114" cy="86" r="14" fill="#eab067" stroke="#99663b"/><circle cx="114" cy="86" r="10" fill="#fff2cf"/>
+<circle cx="224" cy="86" r="14" fill="#eab067" stroke="#99663b"/><circle cx="224" cy="86" r="10" fill="#fff2cf"/>
+<circle cx="334" cy="86" r="14" fill="#eab067" stroke="#99663b"/><circle cx="334" cy="86" r="10" fill="#fff2cf"/>
+<circle cx="114" cy="145" r="14" fill="#eab067" stroke="#99663b"/><circle cx="114" cy="145" r="10" fill="#fff2cf"/>
+<circle cx="224" cy="145" r="14" fill="#eab067" stroke="#99663b"/><circle cx="224" cy="145" r="10" fill="#fff2cf"/>
+<circle cx="334" cy="145" r="14" fill="#eab067" stroke="#99663b"/><circle cx="334" cy="145" r="10" fill="#fff2cf"/><path d="M75 192v14m298 -14v14M75 199h112m74 0h112" fill="none" stroke="#d8e6d6"/><text x="224" y="203" fill="#fff4dc" text-anchor="middle" font-family="monospace" font-size="13">300 mm</text></g>
+  </svg>
+  <div class="drawing-tools" hidden><span class="eyebrow">View</span><div class="view-buttons" role="group" aria-label="Drawing view"><button type="button" data-view="assembly" aria-pressed="true">Isometric</button><button type="button" data-view="sensor" aria-pressed="false">Underside</button></div></div>
+</div><figcaption><span><b>01</b> Piezo disc</span><span><b>02</b> Wooden plate</span><span>Not to scale</span></figcaption></figure></section>
+  <dl class="specs"><div><dt>Platform</dt><dd>300 × 160 <small>mm</small></dd></div><div><dt>Sensor array</dt><dd>6 <small>piezo discs</small></dd></div><div><dt>Project team</dt><dd>Group 16</dd></div><div><dt>Test status</dt><dd class="pending"><i></i> Output unverified</dd></div></dl>
+  <section class="chapter mechanism" id="mechanism"><div class="section-intro"><p class="eyebrow kicker"><i></i> 01 / Mechanism</p><h2>From pressure<br>to pulse.</h2><p>Follow the proposed energy path. Open a stage to see what each component does and what still needs testing.</p><a class="text-link" href="notebook.html#system-architecture">Full system architecture <span aria-hidden="true">↗</span></a></div><div class="stations"><details class="station" name="energy-path" open><summary><span class="number">01</span><strong>Apply pressure</strong><span class="plus" aria-hidden="true"></span></summary><div class="station-copy"><small class="eyebrow">Mechanical input</small><p>A footstep loads the wooden platform. The design record gives nominal dimensions of 300 × 160 × 10 mm; these are not measured tolerances.</p></div></details>
+<details class="station" name="energy-path"><summary><span class="number">02</span><strong>Generate a pulse</strong><span class="plus" aria-hidden="true"></span></summary><div class="station-copy"><small class="eyebrow">Piezoelectric response</small><p>Six piezoelectric discs develop an electrical response as they flex. The pulse depends on the load and mounting; the project has not published measured output.</p></div></details>
+<details class="station" name="energy-path"><summary><span class="number">03</span><strong>Condition the signal</strong><span class="plus" aria-hidden="true"></span></summary><div class="station-copy"><small class="eyebrow">Rectification</small><p>The concept pairs a four-diode bridge with a 50 µF capacitor and a boost converter. These are functional stages, not a verified wiring diagram.</p></div></details>
+<details class="station" name="energy-path"><summary><span class="number">04</span><strong>Evaluate storage</strong><span class="plus" aria-hidden="true"></span></summary><div class="station-copy"><small class="eyebrow">Validation pending</small><p>A TP4056 module and one 3.7 V lithium-ion cell are listed for storage. Charger input, cell compatibility and protection need supervisor review before charging. The ESP32 is listed separately for monitoring.</p></div></details></div></section>
+  <section class="chapter journal" id="journal"><p class="eyebrow kicker"><i></i> 02 / Build journal</p><div class="journal-head"><div><h2>At the workbench.</h2><p>Original photographs from the prototype build and hands-on exercises at Tinkerers Lab. Select a photo for a closer look.</p></div><div class="filters" role="group" aria-label="Filter build photographs" hidden><button type="button" data-filter="All" aria-pressed="true">All</button><button type="button" data-filter="Prototype" aria-pressed="false">Prototype</button><button type="button" data-filter="Workshop" aria-pressed="false">Workshop</button></div></div><div class="records"><article class="record" data-kind="Prototype">
+      <a class="photo" href="assets/images/engineering-journey/piezo-sensor-soldering.jpg" aria-label="Enlarge photo: Sensor preparation">
+        <img src="assets/images/engineering-journey/piezo-sensor-soldering.jpg" alt="Soldering leads to a piezoelectric disc at the workbench" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">⤢</span>
+      </a>
+      <div class="record-body"><small class="eyebrow">Plate 01 / Prototype</small><h3>Sensor preparation</h3><p>A piezo disc on the workbench as its leads are soldered.</p></div>
+    </article>
+<article class="record" data-kind="Prototype">
+      <a class="photo" href="assets/images/engineering-journey/prototype-integration-1.jpg" aria-label="Enlarge photo: Bench integration">
+        <img src="assets/images/engineering-journey/prototype-integration-1.jpg" alt="Student working on the platform and electronics assembly" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">⤢</span>
+      </a>
+      <div class="record-body"><small class="eyebrow">Plate 02 / Prototype</small><h3>Bench integration</h3><p>The team brings the wooden platform and separate electronics together at the bench.</p></div>
+    </article>
+<article class="record" data-kind="Workshop">
+      <a class="photo" href="assets/images/manufacturing/3d-printing/bambu-lab-a1.jpg" aria-label="Enlarge photo: Additive manufacturing">
+        <img src="assets/images/manufacturing/3d-printing/bambu-lab-a1.jpg" alt="Bambu Lab A1 printer inside the workshop" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">⤢</span>
+      </a>
+      <div class="record-body"><small class="eyebrow">Plate 03 / Workshop</small><h3>Additive manufacturing</h3><p>A Bambu Lab A1 used for supervised print practice at Tinkerers Lab.</p></div>
+    </article>
+<article class="record" data-kind="Workshop">
+      <a class="photo" href="assets/images/manufacturing/outputs/3d-printed-benchy.jpg" aria-label="Enlarge photo: A print in miniature">
+        <img src="assets/images/manufacturing/outputs/3d-printed-benchy.jpg" alt="Small white 3D-printed Benchy boat on a wooden surface" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">⤢</span>
+      </a>
+      <div class="record-body"><small class="eyebrow">Plate 04 / Workshop</small><h3>A print in miniature</h3><p>The Benchy practice print records a workshop exercise, not a part of the footplate.</p></div>
+    </article>
+<article class="record" data-kind="Prototype">
+      <a class="photo" href="assets/images/engineering-journey/prototype-integration-2.jpg" aria-label="Enlarge photo: Assembly review">
+        <img src="assets/images/engineering-journey/prototype-integration-2.jpg" alt="Student inspecting components on a workbench" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">⤢</span>
+      </a>
+      <div class="record-body"><small class="eyebrow">Plate 05 / Prototype</small><h3>Assembly review</h3><p>A second view of component placement during prototype development.</p></div>
+    </article>
+<article class="record" data-kind="Workshop">
+      <a class="photo" href="assets/images/manufacturing/laser-cutting/saish-acrylic-nameplate.jpg" aria-label="Enlarge photo: Acrylic engraving">
+        <img src="assets/images/manufacturing/laser-cutting/saish-acrylic-nameplate.jpg" alt="Hand holding an engraved acrylic nameplate reading SAISH" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true">⤢</span>
+      </a>
+      <div class="record-body"><small class="eyebrow">Plate 06 / Workshop</small><h3>Acrylic engraving</h3><p>A personalized nameplate made during the laser-cutting exercise.</p></div>
+    </article></div><p class="sr" id="filter-status" aria-live="polite"></p></section>
+  <section class="chapter resources" id="notebook"><div class="section-intro"><p class="eyebrow kicker"><i></i> 03 / Documentation</p><h2>The engineering<br>notebook.</h2><p>Go beyond the overview with the original project’s design records, component inventory, and test notes.</p></div><div class="index-links"><a href="notebook.html#cad-design"><small>01</small><span>CAD &amp; 3D explorer</span>↗</a><a href="notebook.html#bom-section"><small>02</small><span>Bill of materials</span>↗</a><a href="notebook.html#testing"><small>03</small><span>Testing &amp; validation</span>↗</a><a href="notebook.html#team"><small>04</small><span>Team &amp; faculty</span>↗</a></div></section>
+</main>
+<footer><div class="shell footer-inner"><div><strong>Magic Step</strong><p>Project by Saish Godage &amp; Ayush Jadhav<br>Group 16 · Mechanical Engineering · Sanjivani University</p></div><div class="footer-links"><a href="https://github.com/Saigholap999/magic-step-website">Project repository ↗</a><a href="https://github.com/saishgodage45-jpg/magic-step-website">Original project ↗</a></div></div></footer>
+<dialog id="viewer" aria-labelledby="photo-title"><div class="dialog-head"><strong id="photo-title"></strong><form method="dialog"><button aria-label="Close photograph">Close ×</button></form></div><img id="large-photo" alt=""><p id="photo-caption"></p></dialog>
+</body></html>
